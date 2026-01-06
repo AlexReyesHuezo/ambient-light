@@ -19,7 +19,7 @@ class AmbientLight extends HTMLElement {
   render() {
     this.shadowRoot.setHTMLUnsafe(/* html for ambient light component */`
       <div class="container">
-      
+        <slot></slot>
       </div>
     `);
   }
