@@ -1,0 +1,25 @@
+{
+  "name": "ambient-light",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "rm -rf dist && vite build",
+    "preview": "vite preview",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "eslint": "9.22.0",
+    "eslint-config-manzdev": "1.0.14-alpha",
+    "gh-pages": "^6.3.0",
+    "oxlint": "^1.36.0",
+    "stylelint": "16.3.1",
+    "stylelint-config-manzdev": "^0.0.18",
+    "vite": "^7.1.6",
+    "vite-tsconfig-paths": "^6.0.3"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0+sha512.72d699da16b1179c14ba9e64dc71c9a40988cbdc65c264cb0e489db7de917f20dcf4d64d8723625f2969ba52d4b7e2a1170682d9ac2a5dcaeaab732b7e16f04a"
+}

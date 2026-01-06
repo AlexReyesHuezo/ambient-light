@@ -1,0 +1,5 @@
+ignoredBuiltDependencies:
+  - esbuild
+  - unrs-resolver
+
+minimumReleaseAge: 1440
